@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "firstname": "畠中",
+    "lastname": "正田",
+    "age": 24
+  },
+  {
+    "id": 2,
+    "firstname": "未来",
+    "lastname": "美園",
+    "age": 28
+  },
+  {
+    "id": 3,
+    "firstname": "一郎",
+    "lastname": "桜庭",
+    "age": 23
+  }
+]
